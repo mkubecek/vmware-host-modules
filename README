@@ -13,12 +13,7 @@ a particular version of Player or Workstation.
 From these tags, branches "workstation-${version}" is forked. This branch
 tracks changes needed to build the modules against recent kernel versions.
 In general, one should always use current branch head for the build. For
-versions before 17.0, there are also branches "player-${version}" but as
-the module sources have been identical between Workstation and Player for
-quite long, there seems to be no need to duplicate the work. Therefore the
-"workstation-*" branches should be also used for Player >= 17.0 (and can be
-in fact used for older as well). If the situation changes in the future,
-Player related branches can be introduced again.
+versions 16.2.5 only.
 
 In the past, tags in the form "w${ver}-k${ver}" and "p${ver}-k${kver}" were
 also provided to mark the snapshots deemed sufficient to build modules for
@@ -31,7 +26,7 @@ that have been addressed long ago. Therefore, starting with kernel 6.0,
 these per kernel tags are no longer going to be provided.
 
 At the moment, changes are tested to build against all (vanilla) kernel
-releases starting with 4.9.
+releases starting with 7.0.  I have only tested this on Ubuntu 26.04
 
 This repository is provided "as is" with no guarantees. Use the contents on
 your own risk.
